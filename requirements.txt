@@ -1,0 +1,10 @@
+torch
+torchaudio
+librosa
+soundfile
+scikit-learn
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
